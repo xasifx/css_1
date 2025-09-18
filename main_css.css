@@ -1,0 +1,40 @@
+body{
+   background-image: url(sl_0210121_40570_58.jpg);
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   background-size: cover;
+   background-position: center;
+   color: white;
+}
+p{
+   color: white;
+   text-align: left;
+}
+#para{
+   border: white solid;
+   
+}
+#head{
+   text-align: center;
+   font-weight: 150;
+   
+   color: #D1D8BE;
+   border-style: dashed;
+   border-radius: 20px;
+   border-width: 2px;
+
+}
+#box1{
+   border: rgb(113, 113, 113) solid;
+   background-image: url(grunge-gray-concrete-textured.jpg);
+   border-radius: 20px;
+   padding: 30px;
+}
+#info{
+   background: rebeccapurple ;
+  padding: 7px;
+}
+#span
+{
+   background: rgba(146, 5, 5, 0.703);
+}
